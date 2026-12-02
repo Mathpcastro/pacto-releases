@@ -1,6 +1,17 @@
 {
   "notices": [
     {
+      "id": "v1-15-5",
+      "date": "2026-12-02",
+      "title": "Piloto automático volta a montar as imagens dos cards",
+      "body": "Corrigimos o erro que impedia alguns computadores de montar a imagem do card. Se um carrossel ficou com erro no Piloto automático, abra o piloto e toque em Retomar.",
+      "action": {
+        "label": "Abrir piloto",
+        "view": "pilot"
+      },
+      "minVersion": "1.15.5"
+    },
+    {
       "id": "v1-15-4",
       "date": "2026-12-02",
       "title": "Menu da sua conta abre inteiro em telas estreitas",
@@ -127,18 +138,6 @@
         "view": "pilot"
       },
       "minVersion": "0.9.0"
-    },
-    {
-      "id": "estrategia-contexto",
-      "date": "2026-11-05",
-      "important": true,
-      "title": "Seu Contexto da Marca agora vira um plano de venda",
-      "body": "O Carrossell passou a montar o Contexto da Marca pensando em como vender: para quem falar, quais assuntos atraem o cliente antes de ele conhecer o seu produto, quanto de cada tipo de post e qual CTA usar. Se você configurou a marca antes desta versão, abra Marca › Contexto e clique em \"Melhorar estratégia\". Você revisa a nova versão antes de trocar.",
-      "action": {
-        "label": "Melhorar estratégia",
-        "view": "brand:contexto"
-      },
-      "minVersion": "0.8.0"
     }
   ]
 }
